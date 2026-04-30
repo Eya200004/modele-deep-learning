@@ -3,7 +3,7 @@ import requests
 url = "http://127.0.0.1:5000/predict"
 
 
-image_path = "test2.avif"  
+image_path = "photos/test2.avif"  
 
 with open(image_path, "rb") as f:
     response = requests.post(url, files={"image": f})
